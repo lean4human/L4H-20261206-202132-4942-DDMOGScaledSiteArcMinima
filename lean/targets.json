@@ -24,6 +24,30 @@
           "value": "下界和达到下界的构造给出问题 1.11 在指定参数范围内的精确最小值。一般情况下，能达到该下界的最小饰图阶数仍待确定。"
         }
       },
+      "review": {
+        "boundary_cases": "The interval requires r at least one. The last conjunct covers zero sites even when either finite graph has order zero.",
+        "correspondence": {
+          "conclusion": "There are at least three internal arcs per occupied site, exactly nine per copy in the scaled construction, and zero for the edgeless boundary.",
+          "correspondence": "The three conjuncts of wishpool_target_prop quantify over arbitrary attachments, witnesses with three sites per copy, and the zero-site edgeless graphs.",
+          "definitions": "A site is a distinct base vertex incident to a cross arc. Internal edges are ordered adjacent pairs of ornament vertices.",
+          "hypotheses": "The graph labels occupy the two consecutive intervals and the unshifted asymmetric weighted join is itself difference distance magic.",
+          "reviewer": "site-review-dTVESxxYv-nbUss3PLtENQltBfqz4biDjeUS_FownWA",
+          "scope": "The positive construction is restricted to the displayed inequalities in r, n and k. The zero-site clause is an extension outside the positive question.",
+          "source_statement": "Question 1.11 concerns the minimum ornament size in arcs. The selected result gives a universal bound, an attaining family and an edgeless boundary case."
+        },
+        "dependencies": "The bound and construction use finite sums, sign-controlled adjacency, the base label bijection and the credited scaled_site_counts theorem.",
+        "domains": "The lower bound allows arbitrary finite vertex types. The construction ranges over natural r, n and k and writes its base as Fin n.",
+        "evidence": {
+          "audit_sha256": "1e07d2bbe80eafd83a90fe2536cb71fc8eb57c9f67ecfdceff6c068946101446",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5619a52f15fae78b408f5ec543ddbe34689e32be958b0aa605fd9c921be35acf"
+        },
+        "nonvacuity": "At r=1 the bounds permit n=3, k=13. The positive construction supplies a witness, and the zero-site pair is given explicitly.",
+        "preparer": "site-publication-0096e4ad324a042cba969b73626c2c62c1c067a1",
+        "reviewer": "site-review-dTVESxxYv-nbUss3PLtENQltBfqz4biDjeUS_FownWA",
+        "source_sha256": "fd35fd11f3f2c08ce744fdc427ce4f529259f23674432c8302d27e4ed4b8d64e",
+        "target_digest": "516e1951138d239ae7395b33bb30631c6d26c1ccd2bb60af8a721df386060bb9"
+      },
       "source": {
         "authors": [
           "Roza Aceska",
@@ -37,7 +61,7 @@
         "revision": "0096e4ad324a042cba969b73626c2c62c1c067a1",
         "sha256": "fd35fd11f3f2c08ce744fdc427ce4f529259f23674432c8302d27e4ed4b8d64e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "516e1951138d239ae7395b33bb30631c6d26c1ccd2bb60af8a721df386060bb9"
     }
   }
