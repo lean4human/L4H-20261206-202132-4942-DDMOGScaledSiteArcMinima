@@ -9,5 +9,36 @@
   "harness_revision": "2902e03cd84c8b2489a5fbbd1887559faf51ba1d",
   "repository": "lean4human/L4H-20261206-202132-4942-DDMOGScaledSiteArcMinima",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Every unshifted weighted attachment occupying $s$ sites has at least $3s$ internal ornament arcs. For each integer $r\\ge 1$ put $A=15r-14$ and $B=16r-15$. If $3B\\le n<4A$ and $16B\\le n+k$, an edgeless base of order $n$ admits a $3r$-site ornament of order $k$ with exactly $9r$ internal arcs. In the zero-site boundary case, the edgeless ornament attains zero arcs for every pair of base and ornament orders.",
+          "title": "Eventual arc minima for site counts divisible by three",
+          "value": "The lower bound and the attaining construction give an exact minimum in the specified range for Question 1.11. The least ornament order at which the bound is attained remains open in general."
+        },
+        "zh": {
+          "statement": "原始无平移带权拼接中，占用 $s$ 个附接点的饰图至少有 $3s$ 条内部弧。对每个整数 $r\\ge 1$，令 $A=15r-14$、$B=16r-15$。若 $3B\\le n<4A$ 且 $16B\\le n+k$，则存在一个 $k$ 阶饰图，可在 $n$ 阶无弧基图上占用 $3r$ 个附接点，且恰有 $9r$ 条内部弧。附接点数为零时，对任意基图和饰图阶数都可用无弧构造达到零条弧。",
+          "title": "附接点数为三的倍数时的最终最少弧数",
+          "value": "下界和达到下界的构造给出问题 1.11 在指定参数范围内的精确最小值。一般情况下，能达到该下界的最小饰图阶数仍待确定。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Roza Aceska",
+          "McKailyn Lort",
+          "Allison Ripperger",
+          "Zach Wilcher"
+        ],
+        "locator": "Original statement and definitions, derived from arXiv:2611.10196v1, Question 1.11 and Definitions 1.4–1.5",
+        "path": "README.md",
+        "prior_credit": "The trureturing development proves the restricted result at revision 2669ea7fe350f815b9d84bfff3eb4e33f3a22f6a, D5.S3.Combinatorics.EdgeLabeling.DDMOGWeightedThreeSites.Scaled.scaled_site_counts.",
+        "revision": "0096e4ad324a042cba969b73626c2c62c1c067a1",
+        "sha256": "fd35fd11f3f2c08ce744fdc427ce4f529259f23674432c8302d27e4ed4b8d64e"
+      },
+      "state": "preparing",
+      "target_digest": "516e1951138d239ae7395b33bb30631c6d26c1ccd2bb60af8a721df386060bb9"
+    }
+  }
 }
