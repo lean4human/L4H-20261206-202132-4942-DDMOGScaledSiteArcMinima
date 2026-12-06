@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A zero weight gives no cross adjacency because each base label is positive.",
+      "clause": "weighted-join",
+      "conclusion": "The joined graph must be asymmetric and the combined labelling must have equal difference weights.",
+      "definitions": "The incoming sum minus the outgoing sum defines weight. The two cross-adjacency equations use its opposite signs.",
+      "dependencies": "The sum-type vertex set separates base and ornament arcs, while Sum.elim gives the combined label.",
+      "hypotheses": "The base label bijection has positive range; labels of ornament vertices use the disjoint consecutive interval.",
+      "nonvacuity": "The cited construction gives nonzero weights at actual sites, with the edgeless examples illustrating zero weights.",
+      "quantifiers": "The condition ranges over every ornament vertex, with a base witness for each nonzero magnitude.",
+      "scope_and_credit": "The unshifted signed join is the paper construction in Definitions 1.4 and 1.5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero sites the lower bound is zero. Multiple cross arcs at the same base vertex contribute one site.",
+      "clause": "bound",
+      "conclusion": "The inequality is precisely three times the distinct site count bounded by the internal arc count.",
+      "definitions": "The attachmentNodes filter counts base vertices incident in either direction. Counting ordered pairs of adjacent ornament vertices gives edgeCount.",
+      "dependencies": "The universal bound uses the labelled join and finite cardinality; the upstream development proves the balance and arc estimates.",
+      "hypotheses": "Both the base labelling and the unshifted attachment predicates are assumptions of the bound.",
+      "nonvacuity": "There are actual attachments attaining this bound by the second and third conjuncts.",
+      "quantifiers": "The first conjunct quantifies over every finite base and ornament and every natural site count.",
+      "scope_and_credit": "This is the lower-bound part of the named trureturing result for the original join.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For r=1, A=B=1 and n must be three. The label interval then extends through sixteen when k is at least thirteen.",
+      "clause": "scaled-family",
+      "conclusion": "The graph has k vertices and exactly 9r arcs on an edgeless n-vertex base with exactly 3r sites.",
+      "definitions": "The Lean statement substitutes 16*r-15 for B and 15*r-14 for A throughout the inequalities.",
+      "dependencies": "The edgeless base labels v.val+1 exhaust the integers from one through n. The finite witness cardinality fixes ornament order.",
+      "hypotheses": "The lower bound on n is inclusive, the upper bound strict, and n+k is at least 16B.",
+      "nonvacuity": "Taking n=3 and k=13 with r=1 gives admissible parameters and the theorem supplies an actual witness.",
+      "quantifiers": "For each natural r at least one and base and ornament orders n,k, the implication supplies an existential graph and labelling.",
+      "scope_and_credit": "The scaled construction is due to trureturing and addresses just the specified parameter family.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The natural quantification includes n=0 and k=0. Empty intervals and the finite empty graph have the expected cardinalities.",
+      "clause": "boundary",
+      "conclusion": "The displayed edgeless pair simultaneously has zero occupied sites and zero internal ornament arcs.",
+      "definitions": "Bottom Digraph has no internal arcs, and weights on every ornament vertex are zero.",
+      "dependencies": "Fin n and Fin k carry their finite instances, and the offset label expression starts at n+1.",
+      "hypotheses": "The chosen consecutive base and shifted ornament labels work on the two finite vertex sets.",
+      "nonvacuity": "Explicit bottom digraphs and displayed labellings give witnesses directly for every order.",
+      "quantifiers": "Both orders n and k range over all natural numbers, independently of r and its positive range.",
+      "scope_and_credit": "Zero sites is a boundary statement of the Lean formalization adjacent to the positive-site paper problem.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5619a52f15fae78b408f5ec543ddbe34689e32be958b0aa605fd9c921be35acf",
+  "repository": "lean4human/L4H-20261206-202132-4942-DDMOGScaledSiteArcMinima",
+  "reviewer_operation": "site-review-dTVESxxYv-nbUss3PLtENQltBfqz4biDjeUS_FownWA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared the original publication, the archived Target.lean file and the unrestricted and construction parts of the credited scaled_site_counts theorem. The four clause anchors cover the signed join, both label intervals, site and arc counts, all three inequalities, attainment and the separate zero-site boundary.",
+  "source_digest": "fd35fd11f3f2c08ce744fdc427ce4f529259f23674432c8302d27e4ed4b8d64e",
+  "target_id": "proposition"
+}

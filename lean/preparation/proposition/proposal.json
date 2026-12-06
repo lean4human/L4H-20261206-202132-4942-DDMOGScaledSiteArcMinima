@@ -1,0 +1,96 @@
+{
+  "clauses": [
+    {
+      "excerpt": "A nonzero ornament weight determines a cross arc at the base label equal to its magnitude.",
+      "id": "weighted-join",
+      "lean_fragment": "(∀ x, ScaledOrnaments.weight H h x = 0 ∨ ∃ v, |ScaledOrnaments.weight H h x| = g v)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Every unshifted weighted attachment occupying $s$ sites has at least $3s$ internal ornament arcs.",
+      "id": "bound",
+      "lean_fragment": "3 * s ≤ ScaledOrnaments.edgeCount H",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "If $3B\\le n<4A$ and $16B\\le n+k$",
+      "id": "scaled-family",
+      "lean_fragment": "16 * (16 * r - 15) ≤ n + k →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the edgeless ornament attains zero arcs for every pair of base and ornament orders.",
+      "id": "boundary",
+      "lean_fragment": "ScaledOrnaments.edgeCount (⊥ : Digraph (Fin k)) = 0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-0096e4ad324a042cba969b73626c2c62c1c067a1",
+  "reading": {
+    "en": {
+      "contribution": "The construction attains the universal lower bound for positive multiples of three in the specified range of base and ornament orders.",
+      "credit": "Aceska, Lort, Ripperger and Wilcher introduce the minimization problem. The scaled bound and construction are proved in trureturing.",
+      "motivation": "Question 1.11 asks how few internal arcs can realize a prescribed number of attachment sites.",
+      "statement": "Every unshifted weighted attachment occupying $s$ sites has at least $3s$ internal ornament arcs. For each integer $r\\ge 1$ put $A=15r-14$ and $B=16r-15$. If $3B\\le n<4A$ and $16B\\le n+k$, an edgeless base of order $n$ admits a $3r$-site ornament of order $k$ with exactly $9r$ internal arcs. In the zero-site boundary case, the edgeless ornament attains zero arcs for every pair of base and ornament orders.",
+      "title": "Eventual arc minima for site counts divisible by three"
+    },
+    "zh": {
+      "contribution": "在给定的基图阶数与饰图阶数范围内，每个正的三的倍数附接点数都能达到通用下界。",
+      "credit": "Aceska、Lort、Ripperger 和 Wilcher 提出极小化问题，trureturing 给出缩放构造和下界的 Lean 证明。",
+      "motivation": "论文问题 1.11 询问，固定饰图阶数与附接点数时，至少需要多少条内部弧。",
+      "statement": "原始无平移带权拼接中，占用 $s$ 个附接点的饰图至少有 $3s$ 条内部弧。对每个整数 $r\\ge 1$，令 $A=15r-14$、$B=16r-15$。若 $3B\\le n<4A$ 且 $16B\\le n+k$，则存在一个 $k$ 阶饰图，可在 $n$ 阶无弧基图上占用 $3r$ 个附接点，且恰有 $9r$ 条内部弧。附接点数为零时，对任意基图和饰图阶数都可用无弧构造达到零条弧。",
+      "title": "附接点数为三的倍数时的最终最少弧数"
+    }
+  },
+  "repository": "lean4human/L4H-20261206-202132-4942-DDMOGScaledSiteArcMinima",
+  "review_scope": {
+    "boundary_cases": "The interval requires r at least one. The last conjunct covers zero sites even when either finite graph has order zero.",
+    "correspondence": {
+      "conclusion": "There are at least three internal arcs per occupied site, exactly nine per copy in the scaled construction, and zero for the edgeless boundary.",
+      "correspondence": "The three conjuncts of wishpool_target_prop quantify over arbitrary attachments, witnesses with three sites per copy, and the zero-site edgeless graphs.",
+      "definitions": "A site is a distinct base vertex incident to a cross arc. Internal edges are ordered adjacent pairs of ornament vertices.",
+      "hypotheses": "The graph labels occupy the two consecutive intervals and the unshifted asymmetric weighted join is itself difference distance magic.",
+      "reviewer": "site-review-dTVESxxYv-nbUss3PLtENQltBfqz4biDjeUS_FownWA",
+      "scope": "The positive construction is restricted to the displayed inequalities in r, n and k. The zero-site clause is an extension outside the positive question.",
+      "source_statement": "Question 1.11 concerns the minimum ornament size in arcs. The selected result gives a universal bound, an attaining family and an edgeless boundary case."
+    },
+    "dependencies": "The bound and construction use finite sums, sign-controlled adjacency, the base label bijection and the credited scaled_site_counts theorem.",
+    "domains": "The lower bound allows arbitrary finite vertex types. The construction ranges over natural r, n and k and writes its base as Fin n.",
+    "nonvacuity": "At r=1 the bounds permit n=3, k=13. The positive construction supplies a witness, and the zero-site pair is given explicitly.",
+    "preparer": "site-publication-0096e4ad324a042cba969b73626c2c62c1c067a1",
+    "reviewer": "site-review-dTVESxxYv-nbUss3PLtENQltBfqz4biDjeUS_FownWA",
+    "source_sha256": "fd35fd11f3f2c08ce744fdc427ce4f529259f23674432c8302d27e4ed4b8d64e",
+    "target_digest": "516e1951138d239ae7395b33bb30631c6d26c1ccd2bb60af8a721df386060bb9"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Roza Aceska",
+      "McKailyn Lort",
+      "Allison Ripperger",
+      "Zach Wilcher"
+    ],
+    "locator": "Original statement and definitions, derived from arXiv:2611.10196v1, Question 1.11 and Definitions 1.4–1.5",
+    "path": "README.md",
+    "prior_credit": "The trureturing development proves the restricted result at revision 2669ea7fe350f815b9d84bfff3eb4e33f3a22f6a, D5.S3.Combinatorics.EdgeLabeling.DDMOGWeightedThreeSites.Scaled.scaled_site_counts.",
+    "revision": "0096e4ad324a042cba969b73626c2c62c1c067a1",
+    "sha256": "fd35fd11f3f2c08ce744fdc427ce4f529259f23674432c8302d27e4ed4b8d64e"
+  },
+  "source_digest": "fd35fd11f3f2c08ce744fdc427ce4f529259f23674432c8302d27e4ed4b8d64e",
+  "sources": {
+    "README.md": {
+      "sha256": "fd35fd11f3f2c08ce744fdc427ce4f529259f23674432c8302d27e4ed4b8d64e"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\n/-!\nDefinitions adapted from the trureturing DDMOG development, Apache-2.0.\nSource revision: 2669ea7fe350f815b9d84bfff3eb4e33f3a22f6a.\n-/\n\nopen Finset\n\nopen Classical in\nnoncomputable def ScaledOrnaments.weight {V : Type} [Fintype V] (D : Digraph V)\n    (label : V → ℤ) (vertex : V) : ℤ :=\n  (∑ v, if D.Adj v vertex then label v else 0) -\n    (∑ v, if D.Adj vertex v then label v else 0)\n\ndef ScaledOrnaments.IsDDMLabeling {V : Type} [Fintype V] (D : Digraph V) (label : V → ℤ) : Prop :=\n  Set.BijOn label Set.univ (Set.Icc (1 : ℤ) (Fintype.card V : ℤ)) ∧\n    ∃ k : ℕ, ∀ v, ScaledOrnaments.weight D label v = (k : ℤ)\n\nopen Classical in\nnoncomputable def ScaledOrnaments.edgeCount {V : Type} [Fintype V] (D : Digraph V) : ℕ :=\n  Fintype.card {e : V × V // D.Adj e.1 e.2}\n\nnoncomputable def ScaledOrnaments.weightedJoin {V W : Type} [Fintype W] (G : Digraph V)\n    (g : V → ℤ) (H : Digraph W) (h : W → ℤ) : Digraph (V ⊕ W) where\n  Adj\n    | .inl v, .inl u => G.Adj v u\n    | .inr x, .inr y => H.Adj x y\n    | .inl v, .inr x => ScaledOrnaments.weight H h x = -g v\n    | .inr x, .inl v => ScaledOrnaments.weight H h x = g v\n\nopen Classical in\nnoncomputable def ScaledOrnaments.attachmentNodes {V W : Type} [Fintype V] [Fintype W]\n    (G : Digraph V) (g : V → ℤ) (H : Digraph W) (h : W → ℤ) : Finset V :=\n  univ.filter fun v => ∃ x,\n    (ScaledOrnaments.weightedJoin G g H h).Adj (.inl v) (.inr x) ∨\n    (ScaledOrnaments.weightedJoin G g H h).Adj (.inr x) (.inl v)\n\ndef ScaledOrnaments.UnshiftedAttachment {V W : Type} [Fintype V] [Fintype W]\n    (s : ℕ) (G : Digraph V) (g : V → ℤ) (H : Digraph W) (h : W → ℤ) : Prop :=\n  Set.BijOn h Set.univ\n    (Set.Icc ((Fintype.card V : ℤ) + 1) ((Fintype.card V : ℤ) + Fintype.card W)) ∧\n  (∀ x, ScaledOrnaments.weight H h x = 0 ∨ ∃ v, |ScaledOrnaments.weight H h x| = g v) ∧\n  Std.Asymm (ScaledOrnaments.weightedJoin G g H h).Adj ∧\n  ScaledOrnaments.IsDDMLabeling (ScaledOrnaments.weightedJoin G g H h) (Sum.elim g h) ∧\n  (ScaledOrnaments.attachmentNodes G g H h).card = s\n\ndef wishpool_target_prop : Prop :=\n  (∀ {V W : Type} [Fintype V] [Fintype W] {s : ℕ}\n      {G : Digraph V} {g : V → ℤ} {H : Digraph W} {h : W → ℤ},\n    ScaledOrnaments.IsDDMLabeling G g → ScaledOrnaments.UnshiftedAttachment s G g H h → 3 * s ≤ ScaledOrnaments.edgeCount H) ∧\n  (∀ r n k : ℕ, 1 ≤ r → 3 * (16 * r - 15) ≤ n → n < 4 * (15 * r - 14) →\n    16 * (16 * r - 15) ≤ n + k →\n    ∃ (W : Type) (_fW : Fintype W) (H : Digraph W) (h : W → ℤ),\n      Fintype.card W = k ∧\n      ScaledOrnaments.UnshiftedAttachment (3 * r) (⊥ : Digraph (Fin n))\n        (fun v => (v.val : ℤ) + 1) H h ∧ ScaledOrnaments.edgeCount H = 9 * r) ∧\n  (∀ n k : ℕ,\n    ScaledOrnaments.UnshiftedAttachment 0 (⊥ : Digraph (Fin n)) (fun v => (v.val : ℤ) + 1)\n      (⊥ : Digraph (Fin k)) (fun v => (v.val : ℤ) + ((n : ℤ) + 1)) ∧\n    ScaledOrnaments.edgeCount (⊥ : Digraph (Fin k)) = 0)\n",
+    "state": "preparing",
+    "target_digest": "516e1951138d239ae7395b33bb30631c6d26c1ccd2bb60af8a721df386060bb9"
+  },
+  "target_id": "proposition"
+}
