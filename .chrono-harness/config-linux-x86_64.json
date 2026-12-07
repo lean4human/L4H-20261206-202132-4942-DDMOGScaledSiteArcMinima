@@ -100,7 +100,7 @@
         "id": "installed-registration",
         "location": ".chrono-harness/bin/chrono-judge-registration",
         "presence": "present",
-        "sha256": "955965f6d9219c6a87a35258523de053e3e7a0f60f9ddbcf270978ef4d728e6f"
+        "sha256": "b5f974d3b81fce0b76a9ef3b2666d659ee6c88d28234c01f929e465a3a428d4e"
       },
       {
         "id": "installed-filemap",
@@ -142,7 +142,7 @@
         "id": "installed-inputs",
         "location": ".chrono-harness/bin/chrono-inputs",
         "presence": "present",
-        "sha256": "b714ee3aab20a44182bcef31115a4d3ca69488275d63962c76552055e9788b4d"
+        "sha256": "96c22f7ef9046223fc8221a2ca97692325daba4d69183af1a5fc4d040bacd60f"
       },
       {
         "id": "installed-harness",
@@ -166,7 +166,7 @@
         "id": "installed-judge-ci",
         "location": ".chrono-harness/bin/chrono-judge-ci",
         "presence": "present",
-        "sha256": "967188eba4bfdf53d0baba656cdf8abaacd32f2324d1c888d609aeae5b2dd8ad"
+        "sha256": "b01519ef70a0acc95284baea5464ceda840c91850c8ebbf6fa1c84aea4f5a259"
       },
       {
         "id": "proof-shell",
@@ -1660,7 +1660,7 @@
       "version_argv": [
         "--version"
       ],
-      "expected_version": "chrono-judge-registration 0.1.38"
+      "expected_version": "chrono-judge-registration 0.1.40"
     },
     {
       "id": "chrono-judge-mixed",
@@ -1696,7 +1696,7 @@
       "version_argv": [
         "--version"
       ],
-      "expected_version": "chrono-judge-ci 0.1.23"
+      "expected_version": "chrono-judge-ci 0.1.24"
     },
     {
       "id": "chrono-harness",
@@ -1778,7 +1778,7 @@
       "version_argv": [
         "--version"
       ],
-      "expected_version": "chrono-inputs 0.1.16"
+      "expected_version": "chrono-inputs 0.1.17"
     },
     {
       "id": "python3",
